@@ -1,0 +1,64 @@
+**OnWP: native Android app for WordPress**
+
+**Document guide for using OnWP template**
+
+_**1. Change theme color**_
+
+_**2. Edit URL**_
+
+_**3. Hide category**_
+- Edit this line: _var listCategoryNotShow = ["featured","uncategorized","politics","test1","test2","test3","test4","test5","test6"]_
+- Choose category you want to hide
+
+_**4. Config Admob banner**_
+- Go to the 
+- Edit this line: _var ADBOTTOMBANNER = "ca-app-pub-2974739507750700/2026082674"_
+
+_**5. Config Admob Native Ads**_
+- Go to the 
+- Edit this line: _var ONESIGNALAPPID = "62328da5-2f3a-4dc3-8c41-909ab469d635"_
+- Edit this line: _var NUMBER_NEWS_SHOW_ADS = 5"_
+
+_**6. Change Navigation Title**_
+
+_**7. Enable REST API on your WordPress**_
+
+- If get 404 when browse to http://yoursitename.com/wp-json/wp/v2/posts
+- Go to admin, settings, permalinks, choose "Post Name"
+- Click "Save Changes"
+- Browse to http://yoursitename.com/wp-json/wp/v2/posts
+
+--> success. page displays JSON response
+
+For more info, please check here: https://stackoverflow.com/questions/34670533/wordpress-rest-api-wp-api-404-error
+
+_**8. Setup User for mobile app only**_
+
+**Prepare**
+- If you want to protect your site from anonymous, you should disable the WP REST API for visitors not logged into WordPress. Install this plugin for your WordPress: Disable WP REST API
+- To allow mobile app using Rest API, install this plugin for you WordPress: Application Passwords
+
+--> Go to WordPress Admin Area: Menu > Users > All Users
+
+--> Choose Edit from 1 admin user, scroll at bottom of the page, you will se an area named "Application Passwords"
+
+--> Input "New Application Password Name": ex: android
+
+--> Click "Add New", save the generated password. It's similar to "r0NW vqP1 H1Ci tB7P 4Z0r vD5U". Be sure to save this in a safe location. You will not be able to retrieve it.
+
+**Config**
+- Go to the app > project > Others > GlobalConstant.swift
+- Edit this line: _var user = "...."_    --> Replace "...." by your WordPress user's name
+- Edit this line: _var pass = "...."_    --> Replace "...." by your generated password
+
+--------
+**Everything is OK now. You are ready to earn money!!**
+--------
+_**9. Config OneSignal**_
+
+_**10. Send Notifications**_
+- Login to One Signal
+- Choose your app > Open menu "Messages"
+- Choose "NEW PUSH"
+- Input Title, Message
+- Input LAUNCH URL: xxx://398629   --> Replace "398629" by your Post Id (WordPress). Follow this link to know how to get Post Id: https://kinsta.com/knowledgebase/wordpress-get-post-id/
