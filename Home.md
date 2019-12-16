@@ -51,10 +51,13 @@ _**8. Setup User for mobile app only**_
 - Edit this line: _var user = "...."_    --> Replace "...." by your WordPress user's name
 - Edit this line: _var pass = "...."_    --> Replace "...." by your generated password
 
+_**9. Prevent anonymous access**_
+- Install plugin "Disable WP REST API" on WordPress. 
+
 --------
 **Everything is OK now. You are ready to earn money!!**
 --------
-_**9. Config OneSignal**_
+_**10. Config OneSignal**_
 - Follow this guide: https://www.youtube.com/watch?v=lGCAmFcp92w
 
 _**10. Send Notifications**_
