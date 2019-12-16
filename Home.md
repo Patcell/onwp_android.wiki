@@ -55,6 +55,7 @@ _**8. Setup User for mobile app only**_
 **Everything is OK now. You are ready to earn money!!**
 --------
 _**9. Config OneSignal**_
+- Follow this guide: https://www.youtube.com/watch?v=lGCAmFcp92w
 
 _**10. Send Notifications**_
 - Login to One Signal
