@@ -47,9 +47,10 @@ _**8. Setup User for mobile app only**_
 --> Click "Add New", save the generated password. It's similar to "r0NW vqP1 H1Ci tB7P 4Z0r vD5U". Be sure to save this in a safe location. You will not be able to retrieve it.
 
 **Config**
-- Go to the app > project > Others > GlobalConstant.swift
-- Edit this line: _var user = "...."_    --> Replace "...." by your WordPress user's name
-- Edit this line: _var pass = "...."_    --> Replace "...." by your generated password
+- Go to the app > com.datafy.ontin.network > ApiClient.java
+- Edit this line _String credential = Credentials.basic("user", "generated_pw");_
+--> Replace "user" by your WordPress user's name
+--> Replace "generated_pw" by your generated password
 
 _**9. Prevent anonymous access**_
 - Install plugin "Disable WP REST API" on WordPress. 
