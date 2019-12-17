@@ -5,6 +5,8 @@
 _**1. Change theme color**_
 
 _**2. Edit URL**_
+- Go to the app > com.datafy.ontin > Config.java
+- Edit this line _public static String SITE_URL = "https://ontin.vn";_ --> replace with your URL
 
 _**3. Hide category**_
 - Edit this line: _var listCategoryNotShow = ["featured","uncategorized","politics","test1","test2","test3","test4","test5","test6"]_
