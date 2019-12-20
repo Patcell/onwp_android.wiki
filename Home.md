@@ -2,8 +2,9 @@
 
 **Document guide for using OnWP template**
 
-_**1. Change theme color**_
-
+_**1. Update Android Studio**_
+- If you get message about VCS like this: Invalid VCS root mapping --> Close this notification
+ 
 _**2. Edit URL**_
 - Go to the app > com.datafy.ontin > Config.java
 - Edit this line _public static String SITE_URL = "https://ontin.vn";_ --> replace with your URL
