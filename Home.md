@@ -16,12 +16,12 @@ _**3. Hide category**_
 
 _**4. Config Admob**_
 - Go to the folder res > values > strings.xml
-- Edit this line: _string name="admob">ca-app-pub-2974739507750700~9441357084</string_ --> replace your Admob ID
+- Edit this item: _string name="admob"_ --> replace your Admob ID
 
 _**5. Config Admob Banner and Native Ads**_
 - Go to the folder res > values > strings.xml
-- Banner Ads: edit this line: _<string name="banner_ad_unit_id">ca-app-pub-2974739507750700/3394823482</string>_ --> replace your banner ad unit id 
-- Native Ads: edit this line: _<string name="admob_native_unit_id">ca-app-pub-2974739507750700/4374725053</string>_ --> replace your Native ad unit id 
+- Banner Ads: edit this item: _string name="banner_ad_unit_id"_ --> replace your banner ad unit id 
+- Native Ads: edit this item: _string name="admob_native_unit_id"_ --> replace your Native ad unit id 
 
 - Go to the app > com.datafy.ontin > Config.java
 - Show native ads after x posts --> edit this line: _public static final int NATIVE_ADS_FREQUENCY = 10;_
