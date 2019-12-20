@@ -4,7 +4,7 @@
 
 _**1. Update Android Studio**_
 - Update the latest version
-- If you get message about VCS like this: Invalid VCS root mapping --> Close this notification
+- If you get message about VCS when opening the app like this: Invalid VCS root mapping --> Close this notification
  
 _**2. Edit URL**_
 - Go to the app > com.datafy.ontin > Config.java
@@ -26,15 +26,24 @@ _**5. Config Admob Banner and Native Ads**_
 - Go to the app > com.datafy.ontin > Config.java
 - Show native ads after x posts --> edit this line: _public static final int NATIVE_ADS_FREQUENCY = 10;_
 
-
-<string name="about_page_url">https://datafy.vn/</string>
-<string name="nav_header_title">Ontin</string>
-<string name="nav_header_subtitle">contact@datafy.vn</string>
-<string name="about_page_url">https://datafy.vn/</string>
-<string name="app_name">Ontin</string>
-<string name="site_slogan">Thế giới thông tin</string>
-
 _**6. Change Navigation Title**_
+- Go to the folder res > values > strings.xml
+- Edit this item: _string name="nav_header_title"_
+
+_**7. App Information**_
+- Go to the folder res > values > strings.xml
+- Edit this item: _string name="app_name"_ to change App name
+- Edit this item: _string name="site_slogan"_ to change Slogan
+- Edit this item: _string name="about_page_url"_ to change About Page URL
+
+_**8. Default Image**_
+- Go to the app > com.datafy.ontin > Config.java
+- Edit this line _public static final String DEFAULT_IMAGE_URL = "https://ontin.vn/wp-content/uploads/2019/06/cropped-ColorMag_header.png";_ --> replace with your image URL
+
+_**9. RLT Support**_
+- Go to the app > com.datafy.ontin > Config.java
+- Edit this line _public static boolean RTL_ENABLED = false;_ --> change "false" to "true"
+
 
 _**7. Enable REST API on your WordPress**_
 
