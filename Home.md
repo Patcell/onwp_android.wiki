@@ -16,7 +16,7 @@ _**3. Hide category**_
 
 _**4. Config Admob**_
 - Go to the folder res > values > strings.xml
-- Edit this line: _<string name="admob">ca-app-pub-2974739507750700~9441357084</string>_ --> replace your Admob ID
+- Edit this line: _string name="admob">ca-app-pub-2974739507750700~9441357084</string_ --> replace your Admob ID
 
 _**5. Config Admob Banner and Native Ads**_
 - Go to the folder res > values > strings.xml
