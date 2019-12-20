@@ -3,6 +3,7 @@
 **Document guide for using OnWP template**
 
 _**1. Update Android Studio**_
+- Update the latest version
 - If you get message about VCS like this: Invalid VCS root mapping --> Close this notification
  
 _**2. Edit URL**_
@@ -13,14 +14,25 @@ _**3. Hide category**_
 - Edit this line: _var listCategoryNotShow = ["featured","uncategorized","politics","test1","test2","test3","test4","test5","test6"]_
 - Choose category you want to hide
 
-_**4. Config Admob banner**_
-- Go to the 
-- Edit this line: _var ADBOTTOMBANNER = "ca-app-pub-2974739507750700/2026082674"_
+_**4. Config Admob**_
+- Go to the folder res > values > strings.xml
+- Edit this line: _<string name="admob">ca-app-pub-2974739507750700~9441357084</string>_ --> replace your Admob ID
 
-_**5. Config Admob Native Ads**_
-- Go to the 
-- Edit this line: _var ONESIGNALAPPID = "62328da5-2f3a-4dc3-8c41-909ab469d635"_
-- Edit this line: _var NUMBER_NEWS_SHOW_ADS = 5"_
+_**5. Config Admob Banner and Native Ads**_
+- Go to the folder res > values > strings.xml
+- Banner Ads: edit this line: _<string name="banner_ad_unit_id">ca-app-pub-2974739507750700/3394823482</string>_ --> replace your banner ad unit id 
+- Native Ads: edit this line: _<string name="admob_native_unit_id">ca-app-pub-2974739507750700/4374725053</string>_ --> replace your Native ad unit id 
+
+- Go to the app > com.datafy.ontin > Config.java
+- Show native ads after x posts --> edit this line: _public static final int NATIVE_ADS_FREQUENCY = 10;_
+
+
+<string name="about_page_url">https://datafy.vn/</string>
+<string name="nav_header_title">Ontin</string>
+<string name="nav_header_subtitle">contact@datafy.vn</string>
+<string name="about_page_url">https://datafy.vn/</string>
+<string name="app_name">Ontin</string>
+<string name="site_slogan">Thế giới thông tin</string>
 
 _**6. Change Navigation Title**_
 
