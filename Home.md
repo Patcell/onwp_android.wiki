@@ -40,11 +40,6 @@ _**8. Default Image**_
 - Go to the app > com.datafy.ontin > Config.java
 - Edit this line _public static final String DEFAULT_IMAGE_URL = "https://ontin.vn/wp-content/uploads/2019/06/cropped-ColorMag_header.png";_ --> replace with your image URL
 
-_**9. RLT Support**_
-- Go to the app > com.datafy.ontin > Config.java
-- Edit this line _public static boolean RTL_ENABLED = false;_ --> change "false" to "true"
-
-
 _**7. Enable REST API on your WordPress**_
 
 - If get 404 when browse to http://yoursitename.com/wp-json/wp/v2/posts
