@@ -9,10 +9,10 @@ _**1. Update Android Studio**_
  
 _**2. Edit URL**_
 - Go to the app > com.datafy.ontin > Config.java
-- Edit this line _public static String SITE_URL = "https://ontin.vn";_ --> replace with your URL
+- Edit this line _public static String SITE_URL = "https://datafy.xyz";_ --> replace with your URL
 
 _**3. Hide category**_
-- Edit this line: _var listCategoryNotShow = ["featured","uncategorized","politics","test1","test2","test3","test4","test5","test6"]_
+- Edit this line: _public static List<String> stringsCategoryNoShow = Arrays.asList("category 1", "cat 2", "test3");_
 - Choose category you want to hide
 
 _**4. Config Admob**_
