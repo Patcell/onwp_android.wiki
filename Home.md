@@ -4,14 +4,15 @@
 
 _**1. Update Android Studio**_
 - Update the latest version
-- Change package name: following this guide https://www.youtube.com/watch?v=8XCV7vbwB88
+- Change package name as you want: following this guide https://www.youtube.com/watch?v=8XCV7vbwB88
 - If you get message about VCS when opening the app like this: Invalid VCS root mapping --> Close this notification
  
 _**2. Edit URL**_
-- Go to the app > com.datafy.ontin > Config.java
+- Go to the app > com.datafy.onwp > Config.java
 - Edit this line _public static String SITE_URL = "https://datafy.xyz";_ --> replace with your URL
 
 _**3. Hide category**_
+- Go to the app > com.datafy.onwp > Config.java
 - Edit this line: _public static List<String> stringsCategoryNoShow = Arrays.asList("category 1", "cat 2", "test3");_
 - Choose category you want to hide
 
@@ -24,7 +25,7 @@ _**5. Config Admob Banner and Native Ads**_
 - Banner Ads: edit this item: _string name="banner_ad_unit_id"_ --> replace your banner ad unit id 
 - Native Ads: edit this item: _string name="admob_native_unit_id"_ --> replace your Native ad unit id 
 
-- Go to the app > com.datafy.ontin > Config.java
+- Go to the app > com.datafy.onwp > Config.java
 - Show native ads after x posts --> edit this line: _public static final int NATIVE_ADS_FREQUENCY = 10;_
 
 _**6. Change Navigation Title**_
@@ -38,7 +39,7 @@ _**7. App Information**_
 - Edit this item: _string name="about_page_url"_ to change About Page URL
 
 _**8. Default Image**_
-- Go to the app > com.datafy.ontin > Config.java
+- Go to the app > com.datafy.onwp > Config.java
 - Edit this line _public static final String DEFAULT_IMAGE_URL = "https://ontin.vn/wp-content/uploads/2019/06/cropped-ColorMag_header.png";_ --> replace with your image URL
 
 _**7. Enable REST API on your WordPress**_
@@ -67,7 +68,7 @@ _**8. Setup User for mobile app only**_
 --> Click "Add New", save the generated password. It's similar to "r0NW vqP1 H1Ci tB7P 4Z0r vD5U". Be sure to save this in a safe location. You will not be able to retrieve it.
 
 **Config**
-- Go to the app > com.datafy.ontin.network > ApiClient.java
+- Go to the app > com.datafy.onwp.network > ApiClient.java
 - Edit this line _String credential = Credentials.basic("user", "generated_pw");_
 --> Replace "user" by your WordPress user's name
 --> Replace "generated_pw" by your generated password
