@@ -42,7 +42,7 @@ _**8. Default Image**_
 - Go to the app > com.datafy.onwp > Config.java
 - Edit this line _public static final String DEFAULT_IMAGE_URL = "https://ontin.vn/wp-content/uploads/2019/06/cropped-ColorMag_header.png";_ --> replace with your image URL
 
-_**7. Enable REST API on your WordPress**_
+_**9. Enable REST API on your WordPress**_
 
 - If get 404 when browse to http://yoursitename.com/wp-json/wp/v2/posts
 - Go to admin, settings, permalinks, choose "Post Name"
@@ -53,7 +53,7 @@ _**7. Enable REST API on your WordPress**_
 
 For more info, please check here: https://stackoverflow.com/questions/34670533/wordpress-rest-api-wp-api-404-error
 
-_**8. Setup User for mobile app only**_
+_**10. Setup User for mobile app only**_
 
 **Prepare**
 - If you want to protect your site from anonymous, you should disable the WP REST API for visitors not logged into WordPress. Install this plugin for your WordPress: Disable WP REST API
@@ -73,16 +73,16 @@ _**8. Setup User for mobile app only**_
 --> Replace "user" by your WordPress user's name
 --> Replace "generated_pw" by your generated password
 
-_**9. Prevent anonymous access**_
+_**11. Prevent anonymous access**_
 - Install plugin "Disable WP REST API" on WordPress. 
 
 --------
 **Everything is OK now. You are ready to earn money!!**
 --------
-_**10. Config OneSignal**_
+_**12. Config OneSignal**_
 - Follow this guide: https://www.youtube.com/watch?v=lGCAmFcp92w
 
-_**10. Send Notifications**_
+_**13. Send Notifications**_
 - Login to One Signal
 - Choose your app > Open menu "Messages"
 - Choose "NEW PUSH"
