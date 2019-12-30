@@ -22,8 +22,8 @@ _**4. Config Admob**_
 
 _**5. Config Admob Banner and Native Ads**_
 - Go to the folder res > values > strings.xml
-- Banner Ads: edit this item: _string name="banner_ad_unit_id"_ --> replace your banner ad unit id 
-- Native Ads: edit this item: _string name="admob_native_unit_id"_ --> replace your Native ad unit id 
+- Banner Ads: edit this item: _string name="banner_ad_unit_id"_ --> replace with your banner ad unit id 
+- Native Ads: edit this item: _string name="admob_native_unit_id"_ --> replace with your Native ad unit id 
 
 - Go to the app > com.datafy.onwp > Config.java
 - Show native ads after x posts --> edit this line: _public static final int NATIVE_ADS_FREQUENCY = 10;_
