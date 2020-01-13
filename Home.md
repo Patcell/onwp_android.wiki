@@ -88,3 +88,8 @@ _**13. Send Notifications**_
 - Choose "NEW PUSH"
 - Input Title, Message
 - Input LAUNCH URL: xxx://398629   --> Replace "398629" by your Post Id (WordPress). Follow this link to know how to get Post Id: https://kinsta.com/knowledgebase/wordpress-get-post-id/
+
+_**14. Add images to Icon folder**_
+- Use Android Studio to open project
+- Drag images file from Finder (Mac) or Explorer (Win) to folder res/drawable
+
