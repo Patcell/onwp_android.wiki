@@ -13,7 +13,7 @@ _**2. Edit URL**_
 
 _**3. Hide category**_
 - Go to the app > com.datafy.onwp > Config.java
-- Edit this line: _public static List<String> stringsCategoryNoShow = Arrays.asList("Uncategorized", "FEATURED", "Test1");_
+- Edit this line: _public static List<String> stringsCategoryNoShow = Arrays.asList("uncategorized", "sup 2", "sup3");_
 - Choose category you want to hide
 
 _**4. Config Admob**_
@@ -95,7 +95,7 @@ _**14. Add images to Icon folder**_
 
 _**15. Choose icons image for menu items**_
 - Go to the app > com.datafy.onwp > Config.java
-- Edit this line: _public static List<ModelImage> listIcon = Arrays.asList(new ModelImage(R.drawable.wallet,"Sports"), new ModelImage(R.drawable.bg_share,"Music"), new ModelImage(R.drawable.ic_info,"Mobile"));_
+- Edit this line: _public static List<ModelImage> listIcon = Arrays.asList(new ModelImage(R.drawable.wallet,"Youtube"), new ModelImage(R.drawable.bg_share,"Music"), new ModelImage(R.drawable.ic_info,"Mobile"));_
 
 Where is
 - R.drawable.imageName: name of image in drawable folder
@@ -103,7 +103,7 @@ Where is
 
 If you want to use default icon for menu items
 - Go to the app > com.datafy.onwp > Config.java
-- Comment out line 158: _public static List<ModelImage> listIcon = Arrays.asList(new ModelImage(R.drawable.wallet,"Sports"), new ModelImage(R.drawable.bg_share,"Music"), new ModelImage(R.drawable.ic_info,"Mobile"));_
+- Comment out line 158: _public static List<ModelImage> listIcon = Arrays.asList(new ModelImage(R.drawable.wallet,"Youtube"), new ModelImage(R.drawable.bg_share,"Music"), new ModelImage(R.drawable.ic_info,"Mobile"));_
 - Remove comment at line 155: _public static List<ModelImage> listIcon = new ArrayList<>();_
 
 _**16. Add URL to Left Menu**_
