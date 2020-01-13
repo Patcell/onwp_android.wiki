@@ -93,3 +93,15 @@ _**14. Add images to Icon folder**_
 - Use Android Studio to open project
 - Drag images file from Finder (Mac) or Explorer (Win) to folder res/drawable
 
+_**15. Choose icons image for menu items**_
+- Go to the app > com.datafy.onwp > Config.java
+- Edit this line: _public static List<ModelImage> listIcon = Arrays.asList(new ModelImage(R.drawable.wallet,"Sports"), new ModelImage(R.drawable.bg_share,"Music"), new ModelImage(R.drawable.ic_info,"Mobile"));_
+
+Where is
+- R.drawable.imageName: name of image in drawable folder
+- "Sports", "Music", "Mobile": category name
+
+If you want to use default icon for menu items
+- Go to the app > com.datafy.onwp > Config.java
+- Comment out line 158: _public static List<ModelImage> listIcon = Arrays.asList(new ModelImage(R.drawable.wallet,"Sports"), new ModelImage(R.drawable.bg_share,"Music"), new ModelImage(R.drawable.ic_info,"Mobile"));_
+- Remove comment at line 155: _public static List<ModelImage> listIcon = new ArrayList<>();_
