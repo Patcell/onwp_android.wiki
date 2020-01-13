@@ -108,7 +108,7 @@ If you want to use default icon for menu items
 
 _**16. Add URL to Left Menu**_
 - Go to the app > com.datafy.onwp > Config.java
-- Edit this line: _public static List<Category> listMenuAdd = Arrays.asList(new Category("Google","http://www.google.com",1), new Category("Youtube","https://www.youtube.com",3));_
+- Edit this line: _public static List<Category> listMenuAdd = Arrays.asList(new Category("Google","http://www.google.com",1), new Category("Youtube","https://www.youtube.com",4));_
 
 Where is
 - "Google", "Youtube": menu name
@@ -117,6 +117,6 @@ Where is
 
 If you don't want to add any url to menu
 - Go to the app > com.datafy.onwp > Config.java
-- Comment out line 37: _public static List<Category> listMenuAdd = Arrays.asList(new Category("Google","http://www.google.com",0), new Category("Youtube","https://www.youtube.com",1));_
+- Comment out line 37: _public static List<Category> listMenuAdd = Arrays.asList(new Category("Google","http://www.google.com",1), new Category("Youtube","https://www.youtube.com",4));_
 - Remove comment at line 148: _public static List<Category> listMenuAdd = new ArrayList<>();_
 
