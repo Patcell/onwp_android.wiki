@@ -105,3 +105,18 @@ If you want to use default icon for menu items
 - Go to the app > com.datafy.onwp > Config.java
 - Comment out line 158: _public static List<ModelImage> listIcon = Arrays.asList(new ModelImage(R.drawable.wallet,"Sports"), new ModelImage(R.drawable.bg_share,"Music"), new ModelImage(R.drawable.ic_info,"Mobile"));_
 - Remove comment at line 155: _public static List<ModelImage> listIcon = new ArrayList<>();_
+
+_**16. Add URL to Left Menu**_
+- Go to the app > com.datafy.onwp > Config.java
+- Edit this line: _public static List<Category> listMenuAdd = Arrays.asList(new Category("Google","http://www.google.com",1), new Category("Youtube","https://www.youtube.com",3));_
+
+Where is
+- "Google", "Youtube": menu name
+- "http://www.google.com", "https://www.youtube.com": url
+- 1, 3: menu position on Left Menu
+
+If you don't want to add any url to menu
+- Go to the app > com.datafy.onwp > Config.java
+- Comment out line 37: _public static List<Category> listMenuAdd = Arrays.asList(new Category("Google","http://www.google.com",0), new Category("Youtube","https://www.youtube.com",1));_
+- Remove comment at line 148: _public static List<Category> listMenuAdd = new ArrayList<>();_
+
