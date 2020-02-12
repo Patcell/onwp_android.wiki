@@ -4,7 +4,7 @@
 
 _**1. Update Android Studio**_
 - Update the latest version
-- Change package name as you want: following this guide https://www.youtube.com/watch?v=8XCV7vbwB88
+- Change package name as you want: following this guide https://www.youtube.com/watch?v=dMK-RBVLeIY
 - If you get message about VCS when opening the app like this: Invalid VCS root mapping --> Close this notification
  
 _**2. Edit URL**_
