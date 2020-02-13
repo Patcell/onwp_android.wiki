@@ -18,7 +18,7 @@ _**3. Hide category**_
 
 _**4. Config Admob**_
 - Go to the folder res > values > strings.xml
-- Edit this item: _string name="admob"_ --> replace your Admob ID
+- Edit this item: _string name="admob"_ --> replace your Admob ID (Application ID)
 
 _**5. Config Admob Banner and Native Ads**_
 - Go to the folder res > values > strings.xml
