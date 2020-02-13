@@ -14,7 +14,7 @@ _**2. Edit URL**_
 _**3. Hide category**_
 - Go to the app > com.datafy.onwp > Config.java
 - Edit this line: _public static List<String> stringsCategoryNoShow = Arrays.asList("uncategorized", "sup 2", "sup3");_
-- Choose category you want to hide
+- Choose category you want to hide (case sensitive)
 
 _**4. Config Admob**_
 - Go to the folder res > values > strings.xml
