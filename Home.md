@@ -124,7 +124,8 @@ _**17. Change Application Logo**_
 - Go to this link: https://appicon.co/
 - Drag logo file and choose option Android
 - Click to generate and get a zip file AppIcons.zip
-- Extract zip file, access to folder android: https://github.com/Patcell/onwp_android/blob/master/Screen%20Shot%202020-02-13%20at%2011.51.51.png
+- Extract zip file, access to folder android: 
+![](https://github.com/Patcell/onwp_android/blob/master/Screen%20Shot%202020-02-13%20at%2011.51.51.png)
 - Replace images in sub folder to app > src > res > mipmap-xxx
 
 _**18. Change Package Name to upload to Play Store**_
