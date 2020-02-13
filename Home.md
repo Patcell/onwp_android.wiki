@@ -4,7 +4,6 @@
 
 _**1. Update Android Studio**_
 - Update the latest version
-- Change package name as you want: following this guide https://www.youtube.com/watch?v=dMK-RBVLeIY
 - If you get message about VCS when opening the app like this: Invalid VCS root mapping --> Close this notification
  
 _**2. Edit URL**_
@@ -127,3 +126,7 @@ _**17. Change Application Logo**_
 - Click to generate and get a zip file AppIcons.zip
 - Extract zip file, access to folder android: 
 - Replace images in sub folder to app > src > res > mipmap-xxx
+
+_**18. Change Package Name to upload to Play Store**_
+- Change package name as you want
+- Following this guide https://www.youtube.com/watch?v=dMK-RBVLeIY
