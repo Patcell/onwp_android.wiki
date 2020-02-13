@@ -120,3 +120,10 @@ If you don't want to add any url to menu
 - Comment out line 37: _public static List<Category> listMenuAdd = Arrays.asList(new Category("Google","http://www.google.com",1), new Category("Youtube","https://www.youtube.com",4));_
 - Remove comment at line 148: _public static List<Category> listMenuAdd = new ArrayList<>();_
 
+_**17. Change Application Logo**_
+- Create a logo: png file with size: 1024x1024
+- Go to this link: https://appicon.co/
+- Drag logo file and choose option Android
+- Click to generate and get a zip file AppIcons.zip
+- Extract zip file, access to folder android: 
+- Replace images in sub folder to app > src > res > mipmap-xxx
