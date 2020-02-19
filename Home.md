@@ -131,3 +131,4 @@ _**17. Change Application Logo**_
 _**18. Change Package Name to upload to Play Store**_
 - Change package name as you want
 - Following this guide https://www.youtube.com/watch?v=dMK-RBVLeIY
+- Remember: do not rename "com" package
