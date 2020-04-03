@@ -8,7 +8,7 @@ _**1. Update Android Studio**_
  
 _**2. Edit URL**_
 - Go to the app > com.datafy.onwp > Config.java
-- Edit this line _public static String SITE_URL = "https://datafy.xyz";_ --> replace with your URL
+- Edit this line _public static String SITE_URL = "https://datafy.xyz/";_ --> replace with your URL
 
 _**3. Hide category**_
 - Go to the app > com.datafy.onwp > Config.java
